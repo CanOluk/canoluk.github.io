@@ -2,10 +2,11 @@
 # Site Settings
 # =======================
 locale                   : "en-US"
-title                    : "Home"
+title                    : "Can Oluk"   # used in browser tab and search titles
+masthead_title           : "Home"       # text of the first link in the top navigation
 title_separator          : "-"
 name                     : &name "Can Oluk"
-description              : &description "personal description"
+description              : &description "Can Oluk is a postdoctoral researcher at Boston University. He builds computational models of human visual perception."
 url                      : https://canoluk.github.io
 baseurl                  : ""
 repository               : "canoluk/canoluk.github.io"
@@ -75,7 +76,7 @@ social:
 # Analytics
 # =======================
 analytics:
-  provider               : "google-universal"
+  provider               : false    # off; was "google-universal" with no tracking id
   google:
     tracking_id          :
 
@@ -89,7 +90,7 @@ author:
   location         : "Boston"
   employer         :
   pubmed           :
-  googlescholar    : "[https://scholar.google.com/citations?user=NwCzTz8AAAAJ&hl=en](https://scholar.google.com/citations?user=NwCzTz8AAAAJ&hl=en)"
+  googlescholar    : "https://scholar.google.com/citations?user=NwCzTz8AAAAJ&hl=en"
   email            : "cnoluk@gmail.com"
   researchgate     :
   uri              :
@@ -268,7 +269,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5
 # paginate_path: /page:num/
-timezone: America/New York
+timezone: America/New_York
 
 # =======================
 # Plugins (GitHub Pages–supported)
