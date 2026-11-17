@@ -20,7 +20,7 @@ My approach: Scaling principled, interpretable models to develop mechanistic und
 {: .approach-lead }
 
 <figure style="max-width:720px; margin:0.75rem 0 0.25rem 0; text-align:left;">
-  <img src="/images/figure.png" alt="My figure" style="display:block; width:100%; height:auto;">
+  <img src="/images/figure.png" alt="Diagram: a visual scene is passed to an image-computable model, which produces visually guided behavior" style="display:block; width:100%; height:auto;">
 </figure>  
 
 **Mechanistic understanding**: To understand the principles of visual processing, I develop and compare image-computable models that transform images into perceptual decisions.
@@ -49,28 +49,30 @@ My approach: Scaling principled, interpretable models to develop mechanistic und
   <!-- keep an H3 for TOC/anchors but hide it visually -->
   <h3 id="examples" class="sr-only">Examples</h3>
 
-  **1. Target Identification under high levels of uncertainty**
+  **1. Target identification under high levels of uncertainty**
   {: .example-title}
- **Oluk, C**. and Geisler, W. S. (2025). Evaluating ideal observers for large target identification tasks
-under additive white noise. *77th European Conference on Visual Perception*, Mainz, Germany. [Poster](http://canoluk.github.io/files/ECVP_2025.pdf)
+ **Oluk, C.** and Geisler, W. S. (2025). Evaluating ideal observers for large target identification tasks
+under additive white noise. *47th European Conference on Visual Perception*, Mainz, Germany. [Poster](/files/ECVP_2025.pdf)
 
-  [**Oluk, C**., & Geisler, W. S. (2025)](https://jov.arvojournals.org/article.aspx?articleid=2802525). Target identification under high levels of amplitude, size, orientation and background uncertainty. *Journal of Vision*, 25(2), 3. [GitHub Page.](https://github.com/CanOluk/Target_Identification)
+  [**Oluk, C.**, & Geisler, W. S. (2025)](https://jov.arvojournals.org/article.aspx?articleid=2802525). Target identification under high levels of amplitude, size, orientation and background uncertainty. *Journal of Vision*, 25(2), 3. [GitHub Page.](https://github.com/CanOluk/Target_Identification)
 
-  [**Oluk, C**., & Geisler, W. S. (2023)](https://jov.arvojournals.org/article.aspx?articleid=2792955). Effects of Target-Amplitude and Background-Contrast Uncertainty Predicted by a Normalized Template-Matching Observer. *Journal of Vision*, 23(12), 8. [GitHub Page.](https://github.com/CanOluk/Amplitude_Contrast_Uncertainty)
+  [**Oluk, C.**, & Geisler, W. S. (2023)](https://jov.arvojournals.org/article.aspx?articleid=2792955). Effects of Target-Amplitude and Background-Contrast Uncertainty Predicted by a Normalized Template-Matching Observer. *Journal of Vision*, 23(12), 8. [GitHub Page.](https://github.com/CanOluk/Amplitude_Contrast_Uncertainty)
 
   **2. Perception of 3D orientation and depth of a planar surface**
   {: .example-title}
-  [**Oluk, C**., Bonnen, K., Burge, J., Cormack, L. K., & Geisler, W. S. (2022)](https://jov.arvojournals.org/article.aspx?articleid=2778771). Stereo slant discrimination of planar 3D surfaces: Frontoparallel versus planar matching. *Journal of Vision*, 22(5), 6-6. [GitHub Page.](https://github.com/CanOluk/Stereo-Slant-Discrimination)  
+  [**Oluk, C.**, Bonnen, K., Burge, J., Cormack, L. K., & Geisler, W. S. (2022)](https://jov.arvojournals.org/article.aspx?articleid=2778771). Stereo slant discrimination of planar 3D surfaces: Frontoparallel versus planar matching. *Journal of Vision*, 22(5), 6. [GitHub Page.](https://github.com/CanOluk/Stereo-Slant-Discrimination)  
 
-  [**Oluk, C**., & Geisler, W. S. (2020)](https://jov.arvojournals.org/article.aspx?articleid=2771656). Ideal observers for the estimation of disparity in random-pixel stereograms. *Journal of Vision*, 20(11), 578-578. [GitHub Page.](https://github.com/CanOluk/OptimalDisparityEstimation)
+  [**Oluk, C.**, & Geisler, W. S. (2020)](https://jov.arvojournals.org/article.aspx?articleid=2771656). Ideal observers for the estimation of disparity in random-pixel stereograms. *Vision Sciences Society Meeting*, virtual. Abstract in *Journal of Vision*, 20(11), 578. [GitHub Page.](https://github.com/CanOluk/OptimalDisparityEstimation)
 
   **3. Perception of the global motion direction (ongoing)**
   {: .example-title}
-  **Oluk, C.**, Szinte, M., Masson, G. S., Mamassian, P. (2024). Confidence responses in global motion discrimination task     are well predicted by visual reliability. *Vision Science Society Meeting*, Florida, US. [Poster](http://canoluk.github.io/files/VSS_2024.pdf)
+  [**Oluk, C.**, Szinte, M., Masson, G. S., & Mamassian, P. (2026)](https://doi.org/10.64898/2026.11.12.766172). Confidence in global motion discrimination is better predicted by perceptual reliability than by stimulus-based heuristics. *bioRxiv*.
 
-  **4. Perception direction and magnitude of the vernier presented in a motion stream (ongoing)**
+  **Oluk, C.**, Szinte, M., Masson, G. S., Mamassian, P. (2024). Confidence responses in global motion discrimination task     are well predicted by visual reliability. *Vision Sciences Society Meeting*, Florida, US. [Poster](/files/VSS_2024.pdf)
+
+  **4. Perception of the direction and magnitude of the vernier presented in a motion stream (ongoing)**
   {: .example-title}
-  Holdsworth, M., Menétrey, M. Q., **Oluk, C.**, and Herzog, M. H. (2025). A continuous adjustment task allows for better      understanding of visual feature integration in a Sequential Metacontrast Paradigm. *77th European Conference on Visual       Perception*, Mainz, Germany.
+  Holdsworth, M., Menétrey, M. Q., **Oluk, C.**, and Herzog, M. H. (2025). A continuous adjustment task allows for better      understanding of visual feature integration in a Sequential Metacontrast Paradigm. *47th European Conference on Visual       Perception*, Mainz, Germany.
 </details>
 
 
@@ -89,17 +91,19 @@ I am also broadly interested in human behavior and its underlying neural mechani
 
   **1. Confidence in perception of the global motion direction (ongoing)**
   {: .example-title}
-  **Oluk, C.**, Szinte, M., Masson, G. S., Mamassian, P. (2024). Confidence responses in global motion discrimination task     are well predicted by visual reliability. *Vision Science Society Meeting*, Florida, US. [Poster](http://canoluk.github.io/files/VSS_2024.pdf)
+  [**Oluk, C.**, Szinte, M., Masson, G. S., & Mamassian, P. (2026)](https://doi.org/10.64898/2026.11.12.766172). Confidence in global motion discrimination is better predicted by perceptual reliability than by stimulus-based heuristics. *bioRxiv*.
+
+  **Oluk, C.**, Szinte, M., Masson, G. S., Mamassian, P. (2024). Confidence responses in global motion discrimination task     are well predicted by visual reliability. *Vision Sciences Society Meeting*, Florida, US. [Poster](/files/VSS_2024.pdf)
 
   **2. Awareness of the perception of the vernier presented in a motion stream (ongoing)**
   {: .example-title}
-  Holdsworth, M., Menétrey, M. Q., **Oluk, C.**, and Herzog, M. H. (2025). A continuous adjustment task allows for better      understanding of visual feature integration in a Sequential Metacontrast Paradigm. *77th European Conference on Visual       Perception*, Mainz, Germany.
+  Holdsworth, M., Menétrey, M. Q., **Oluk, C.**, and Herzog, M. H. (2025). A continuous adjustment task allows for better      understanding of visual feature integration in a Sequential Metacontrast Paradigm. *47th European Conference on Visual       Perception*, Mainz, Germany.
 </details>
 
 
 ## 3. Theory for model selection
 
-The theoretical model space for each task is vast. With recent advances in machine learning and computational resources it is now far easier to develop mechanistic models, which makes the practical model space large. Thus, we rely on secondary principles such as simplicity, normative criteria, and assumptions about model type to identify models that are more likely to be human like. I am interested in formalizing these model selection and development procedures, emphasizing generalizability and scalability as prerequisites.
+The theoretical model space for each task is vast. With recent advances in machine learning and computational resources, it is now far easier to develop mechanistic models, which makes the practical model space large. Thus, we rely on secondary principles such as simplicity, normative criteria, and assumptions about model type to identify models that are more likely to be human-like. I am interested in formalizing these model selection and development procedures, emphasizing generalizability and scalability as prerequisites.
 
 <!-- Collapsible “Examples” -->
 <details class="drop" name="research-accordion" markdown="1">
@@ -108,7 +112,7 @@ The theoretical model space for each task is vast. With recent advances in machi
   <!-- keep an H3 for TOC/anchors but hide it visually -->
   <h3 id="examples-3" class="sr-only">Examples</h3>
 
-  **1. Efficiency as a model selection criteria (ongoing)**
+  **1. Efficiency as a model selection criterion (ongoing)**
   {: .example-title}
 </details>
 

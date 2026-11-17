@@ -1,0 +1,17 @@
+/* Only loads on the home page via page_css (see _pages/about.md) */
+
+/* Latest news: compact list in the theme's own colors.
+   The "Earlier news" box is the shared .fold-box style in custom.css. */
+.latest-news {
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.latest-news ul {
+  margin: 0 0 0.5em;
+  padding-left: 1.1em;
+}
+
+.latest-news li {
+  margin-bottom: 0.45em;
+}

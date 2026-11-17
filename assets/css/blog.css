@@ -65,7 +65,21 @@ body.blog-tight .page__title    { margin-top: 0; margin-bottom: .2rem; line-heig
 .blog-meta  { margin-left: .5rem; opacity: .75; font-size: .95rem; }
 .blog-excerpt { margin-top: .3rem; opacity: .9; }
 
-/* Small screens: keep Now reading readable */
+/* "Previously read" box: the shared .fold-box style lives in custom.css.
+   Here only its width on this full-width page (phones: full width) and a bullet-free list. */
+.reading-log {
+  max-width: 34rem;
+}
+.reading-log .reading-log__list {
+  list-style: none;
+  padding-left: .85rem;          /* line up with the box label */
+}
+.reading-log .reading-log__list li {
+  margin: 0 0 .3rem;
+}
+
+/* Small screens: keep Now reading readable and let long lines wrap */
 @media (max-width: 480px) {
-  .now-reading__text { font-size: .95rem; }
+  .now-reading--inline { flex-wrap: wrap; }
+  .now-reading__text { font-size: .95rem; white-space: normal; }
 }
