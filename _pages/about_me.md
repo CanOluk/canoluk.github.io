@@ -11,9 +11,13 @@ page_css:
      To add a place, copy one <li> ... </li> block. The orange dot (class "path__now") marks the current place. -->
 <div class="path-wrap">
 <figure class="path-globe">
-  <img src="/images/path_globe.svg" alt="Globe that shows my path from Ankara to Austin, Paris, Lausanne, and Boston.">
+  <img src="/images/path_globe.svg" alt="Globe that shows my path from Eskişehir, where I was born, to Ankara, Austin, Paris, Lausanne, and Boston.">
 </figure>
 <ol class="path">
+  <li>
+    <span class="path__when">Born in</span>
+    <span class="path__where">Eskişehir, Türkiye</span>
+  </li>
   <li>
     <span class="path__when">2011–2016 · Ankara</span>
     <span class="path__where">Bilkent University</span>
