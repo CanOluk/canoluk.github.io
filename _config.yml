@@ -86,7 +86,8 @@ analytics:
 author:
   name             : "Can Oluk"
   avatar           : "can_oluk.JPG"
-  bio              : " "
+  bio              : "Postdoctoral Researcher<br>Boston University"
+  cv               : "/files/CV_CanOluk.pdf"   # CV link in the sidebar
   location         : "Boston"
   employer         :
   pubmed           :
@@ -107,7 +108,7 @@ author:
   impactstory      :
   lastfm           :
   linkedin         :
-  orcid            :
+  orcid            : "https://orcid.org/0009-0003-3898-8392"
   pinterest        :
   soundcloud       :
   stackoverflow    :

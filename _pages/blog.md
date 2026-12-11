@@ -14,6 +14,7 @@ reading:
   title: "The Experience of Pain"
   author: "Carlo Emilio Gadda"
 # New book? Move the current `reading` entry to the top of `reading_log` (newest first), then put the new book in `reading`.
+# The book cover and the spines on the shelf are drawn from these entries. Nothing else needs to change.
 reading_log:
   - title: "Satantango"
     author: "László Krasznahorkai"
@@ -29,26 +30,33 @@ show_posts: false      # ← flip to true later to display post
 classes: blog-tight
 ---
 
-<!-- Top quote (compact) -->
-> “{{ page.quote.text }}”
-> <span class="blog-quote__author">— {{ page.quote.author }}</span>
-{: .blog-quote}
+<!-- Top quote -->
+<blockquote class="blog-quote">
+  <p>{{ page.quote.text }}</p>
+  <footer class="blog-quote__author">{{ page.quote.author }}</footer>
+</blockquote>
 
-<!-- Now reading (single line) -->
-<div class="now-reading now-reading--inline">
-  <span class="now-reading__label">Now reading:</span>
-  <span class="now-reading__text">
-    {{ page.reading.title }} — {{ page.reading.author }}{% if page.reading.note %} • {{ page.reading.note }}{% endif %}
-  </span>
+<!-- Now reading: the current book as a cover -->
+<div class="now-reading">
+  <div class="book-cover" aria-hidden="true">
+    <span class="book-cover__title">{{ page.reading.title }}</span>
+    <span class="book-cover__author">{{ page.reading.author }}</span>
+  </div>
+  <div class="now-reading__body">
+    <span class="now-reading__label">Now reading</span>
+    <span class="now-reading__title">{{ page.reading.title }}</span>
+    <span class="now-reading__author">{{ page.reading.author }}</span>
+    {% if page.reading.note %}<span class="now-reading__note">{{ page.reading.note }}</span>{% endif %}
+  </div>
 </div>
 
 {% if page.reading_log %}
-<!-- Previously read: all earlier books, in a box that opens on click -->
+<!-- Previously read: all earlier books as spines on a shelf, in a box that opens on click -->
 <details class="fold-box reading-log">
   <summary>Previously read</summary>
-  <ul class="reading-log__list">
+  <ul class="shelf">
     {% for book in page.reading_log %}
-    <li>{{ book.title }} — {{ book.author }}</li>
+    <li class="spine"><span class="spine__book"><span class="spine__title">{{ book.title }}</span> <span class="spine__author">{{ book.author }}</span></span></li>
     {% endfor %}
   </ul>
 </details>

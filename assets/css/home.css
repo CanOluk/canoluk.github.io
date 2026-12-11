@@ -1,17 +1,53 @@
 /* Only loads on the home page via page_css (see _pages/about.md) */
 
-/* Latest news: compact list in the theme's own colors.
+/* The first paragraph (who I am, e-mail, CV) is a little larger and brighter than the rest */
+.page__content > p:first-child {
+  color: var(--heading);
+  font-size: 1.08em;
+  line-height: 1.55;
+}
+
+/* Latest news: a short timeline. Each item has a small ring on a thin vertical line.
    The "Earlier news" box is the shared .fold-box style in custom.css. */
 .latest-news {
-  font-size: 0.9em;
+  font-size: .9em;
   line-height: 1.5;
 }
 
-.latest-news ul {
-  margin: 0 0 0.5em;
-  padding-left: 1.1em;
+.latest-news > ul {
+  margin: .9em 0 1em .35em;
+  padding-left: 0;
+  border-left: 2px solid var(--line);
+  list-style: none;
 }
 
-.latest-news li {
-  margin-bottom: 0.45em;
+.latest-news > ul > li {
+  position: relative;
+  margin-bottom: .85em;
+  padding-left: 1.2em;
+}
+
+.latest-news > ul > li:last-child {
+  margin-bottom: 0;
+}
+
+.latest-news > ul > li::before {
+  content: "";
+  position: absolute;
+  top: .42em;
+  left: -7px;
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+/* inside the "Earlier news" box: plain list */
+.latest-news details ul {
+  padding-left: 2rem;
+}
+
+.latest-news details li {
+  margin-bottom: .45em;
 }

@@ -1,0 +1,108 @@
+/* Only loads on /about_me/ via page_css (see _pages/about_me.md).
+   Colours come from the list at the top of custom.css. */
+
+/* My path: the list on the left, the globe on the right */
+.path-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 1.5rem 2rem;
+  align-items: center;
+  margin: .3rem 0 2.4rem;
+}
+
+.page__content .path-globe {
+  display: block;
+  order: 2;                                /* the globe comes first in the file, so on phones it is on top */
+  margin: 0;
+}
+
+.page__content .path-globe img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+/* The list: a vertical line with one ring per place */
+.page__content ol.path {
+  order: 1;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 2px solid var(--line-solid);
+  list-style: none;
+}
+
+.page__content ol.path > li {
+  position: relative;
+  margin: 0 0 1.15rem;
+  font-size: 1rem;
+}
+
+.page__content ol.path > li:last-child {
+  margin-bottom: 0;
+}
+
+.page__content ol.path > li::before {      /* the ring on the line */
+  content: "";
+  position: absolute;
+  top: .28rem;
+  left: calc(-1.5rem - 7px);
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.page__content ol.path > li.path__now::before {   /* the current place, orange as on the globe */
+  border-color: var(--warm);
+  background: var(--warm);
+}
+
+.path__when,
+.path__where,
+.path__what {
+  display: block;
+}
+
+.path__when {
+  color: var(--muted);
+  font-size: .74rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.path__where {
+  margin: .05rem 0 .15rem;
+  color: var(--heading);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.path__what {
+  font-size: .86rem;
+  line-height: 1.5;
+}
+
+/* Medium screens: a smaller globe leaves more room for the list */
+@media (max-width: 1150px) {
+  .path-wrap {
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 1.5rem 1.4rem;
+  }
+}
+
+/* Narrow screens: the globe on top, the list under it */
+@media (max-width: 900px) {
+  .path-wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .page__content .path-globe {
+    order: 0;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}

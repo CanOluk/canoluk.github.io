@@ -1,36 +1,410 @@
 /* Site-wide plain-CSS overrides, loaded on every page after main.css
    (linked from _includes/head/custom.html).
-   Colours are the theme's own, from _sass/_variables.scss:
-   darker-gray #313436 (page background), dark-gray #494e52, light-gray #bdc1c4 (text). */
 
-/* Sidebar icons: the map-marker and GitHub icons were near-black on the dark
-   background. Give them the same colour as the other sidebar icons and text. */
+   The look of the site is set here. To change a colour everywhere, change it in the
+   list below. Page-specific styles are in home.css, publications.css, blog.css, research.css. */
+
+:root {
+  --bg: #25292e;                        /* page background */
+  --surface: #2d3239;                   /* boxes, menus */
+  --line: rgba(148, 163, 184, .24);     /* thin borders and rules */
+  --line-solid: #3f464f;                /* the same, where a see-through colour cannot be used */
+  --text: #d2d7dd;                      /* body text */
+  --muted: #9aa4af;                     /* secondary text */
+  --heading: #f1f4f7;                   /* headings, names */
+  --accent: #93c5fd;                    /* links and highlights (light blue) */
+  --accent-strong: #c7e0fe;             /* links under the pointer */
+  --accent-ink: #16202c;                /* dark text on the accent colour */
+  --warm: #f0a35c;                      /* second accent (orange), used on the research page */
+}
+
+/* ------------------------------------------------------------------ base */
+
+html {
+  background-color: var(--bg);
+}
+
+body {
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: 6em;                  /* room for the footer */
+}
+
+::selection {
+  background: rgba(147, 197, 253, .30);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--heading);
+  letter-spacing: -.01em;
+}
+
+.page__title {
+  font-size: 1.9em;
+  line-height: 1.15;
+}
+
+.page__content h2 {
+  margin-top: 2em;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 1.3em;
+}
+
+.page__content strong {
+  color: var(--heading);
+  font-weight: 600;
+}
+
+hr {
+  border-top-color: var(--line-solid);
+}
+
+/* Links: the accent colour with a thin, quiet underline that becomes solid under the pointer */
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-strong);
+}
+
+.page__content a {
+  text-decoration: underline;
+  text-decoration-color: rgba(147, 197, 253, .40);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+.page__content a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Keyboard focus: one clear ring in the accent colour (the theme's was orange and dotted) */
+a:focus {
+  outline: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------ width of the pages */
+
+/* The theme kept a wide empty column on the right for a second sidebar that this site does not use.
+   The text column now takes that space, and on wide screens the page is narrower and centred. */
+@media (min-width: 57.8125em) {
+  .page {
+    padding-right: 0;
+  }
+}
+
+@media (min-width: 80em) {
+  #main,
+  .masthead__inner-wrap,
+  .page__footer footer {
+    max-width: 1040px;
+  }
+}
+
+/* Pages without the photo sidebar (research, blog): the text starts at the left edge of the
+   navigation bar. (The theme's own rule is marked !important, so this one has to be too.) */
+#main .page.page--fullwidth {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ------------------------------------------------------------------ navigation bar */
+
+.masthead {
+  border-bottom: 1px solid var(--line);
+}
+
+.masthead__inner-wrap {
+  padding-top: .55em;
+  padding-bottom: .55em;
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+.greedy-nav a {
+  margin: 0 .9rem;
+  color: var(--muted);
+  font-size: .95em;
+}
+
+.greedy-nav a:hover,
+.greedy-nav a.is-current {
+  color: var(--heading);
+}
+
+/* "Home" looks like the other links */
+.masthead__menu-item--lg {
+  padding-right: 0;
+  font-weight: 400;
+}
+
+.greedy-nav .visible-links li:first-child {
+  font-weight: 400;
+}
+
+/* A thin line under the link under the pointer, and under the page that is open */
+.greedy-nav .visible-links a:before {
+  bottom: .2rem;
+  height: 2px;
+  background: var(--accent);
+}
+
+.greedy-nav .visible-links a.is-current:before {
+  -webkit-transform: scaleX(1);
+  -ms-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+/* Small screens: the menu button and the menu it opens, in the site's colours */
+.greedy-nav button {
+  background-color: transparent;
+}
+
+.navicon,
+.navicon:before,
+.navicon:after {
+  width: 22px;
+  height: 2px;
+  background: var(--text);
+}
+
+.navicon:before {
+  top: -7px;
+}
+
+.navicon:after {
+  bottom: -7px;
+}
+
+.greedy-nav .hidden-links {
+  border: 1px solid var(--line-solid);
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+}
+
+.greedy-nav .hidden-links:before {
+  border-color: var(--line-solid) transparent;
+}
+
+.greedy-nav .hidden-links:after {
+  border-color: var(--surface) transparent;
+}
+
+.greedy-nav .hidden-links li {
+  border-bottom: 1px solid var(--line-solid);
+}
+
+.greedy-nav .hidden-links a {
+  color: var(--text);
+}
+
+.greedy-nav .hidden-links a:hover,
+.greedy-nav .hidden-links a.is-current {
+  color: var(--heading);
+  background: rgba(148, 163, 184, .12);
+}
+
+/* ------------------------------------------------------------------ sidebar (photo, name, links) */
+
+.sidebar .author__name {
+  color: var(--heading);
+  font-size: 1.2em;
+  line-height: 1.2;
+}
+
+.sidebar .author__bio {
+  color: var(--muted);
+  font-size: .8em;
+  line-height: 1.45;
+}
+
+.author__urls a {
+  color: var(--text);
+}
+
+.author__urls a:hover {
+  color: var(--heading);
+  text-decoration: none;
+}
+
+/* Sidebar icons: all in one quiet colour (some were near-black in the theme) */
 .author__urls.social-icons .fa,
 .author__urls.social-icons .fab,
-.author__urls.social-icons .fas {
-  color: inherit;
+.author__urls.social-icons .fas,
+.author__urls.social-icons .ai {
+  color: var(--muted);
 }
 
-/* Small screens: the "Follow" menu opened as a white popup with light-gray text
-   (contrast 1.8:1). Use the theme's dark-gray instead (contrast 4.6:1).
-   Desktop widths, where the list sits in the sidebar, are unaffected. */
+/* Wide screens: photo with round corners, everything aligned on its left edge.
+   The photo is cut to a square from its left side, which also removes a white corner
+   at the lower right of the file. */
+@media (min-width: 57.8125em) {
+  .sidebar div.author__avatar {
+    display: block;
+    width: auto;
+  }
+
+  .sidebar img.author__avatar {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 0 50%;
+    padding: 0;
+    border: 0;
+    border-radius: 14px;
+  }
+
+  .sidebar .author__content {
+    margin-top: .9rem;
+  }
+
+  .sidebar .author__name {
+    margin: 0;
+    text-align: left;
+  }
+
+  .sidebar .author__bio {
+    margin: .4rem 0 1rem;
+  }
+
+  .sidebar .author__urls {
+    max-width: 230px;
+    padding-top: .85rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .sidebar .author__urls li {
+    font-size: .8em;
+  }
+}
+
+/* Small screens: a small round photo with the name beside it, and the links in a row below.
+   (The theme showed a large photo and hid the links behind a white "Follow" button.) */
 @media not all and (min-width: 57.8125em) {
-  .author__urls {
-    background: #494e52;
+  .sidebar > div {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 1rem;
   }
-  .author__urls:after {
-    border-color: #494e52 transparent;   /* the popup's arrow */
+
+  .sidebar div.author__avatar {
+    display: block;
+    width: 84px;
+  }
+
+  .sidebar img.author__avatar {
+    display: block;
+    width: 84px;
+    height: 84px;
+    max-width: none;
+    object-fit: cover;
+    object-position: 35% 50%;
+    border-radius: 50%;
+  }
+
+  .sidebar .author__content {
+    display: block;
+    padding: 0;
+    line-height: 1.2;
+  }
+
+  .sidebar .author__name {
+    margin: 0;
+    text-align: left;
+  }
+
+  .sidebar .author__bio {
+    margin: .3rem 0 0;
+  }
+
+  .sidebar .author__urls-wrapper {
+    display: block;
+    grid-column: 1 / -1;
+    margin-top: .9rem;
+    cursor: default;
+  }
+
+  .sidebar .author__urls-wrapper button {
+    display: none;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;           /* the theme's script would hide the list on small screens */
+    position: static;
+    flex-wrap: wrap;
+    gap: .15rem 1.1rem;
+    margin: 0;
+    padding: .7rem 0 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+  }
+
+  .sidebar .author__urls:before,
+  .sidebar .author__urls:after {
+    display: none;
+  }
+
+  .sidebar .author__urls li {
+    margin-bottom: 0;
+    font-size: .8em;
+  }
+
+  .sidebar .author__urls a {
+    margin-bottom: 0;
+    padding: 2px 0;
+  }
+
+  .sidebar {
+    margin-bottom: 1.5em;
   }
 }
 
-/* Collapsible box: <details class="fold-box"><summary>Label</summary><ul>...</ul></details>
-   A compact sibling of the research page's .drop boxes (same border, radius and caret).
+/* ------------------------------------------------------------------ footer */
+
+.page__footer {
+  margin-top: 0;
+  border-top: 1px solid var(--line);
+  background-color: transparent;
+  color: var(--muted);
+}
+
+.page__footer footer {
+  margin-top: 1.1em;
+  padding-bottom: 1.3em;
+}
+
+.page__footer-copyright {
+  font-size: .72em;
+}
+
+/* ------------------------------------------------------------------ boxes that open on click
+
+   <details class="fold-box"><summary>Label</summary><ul>...</ul></details>
    Used for "Earlier news" (home) and "Previously read" (blog). */
 details.fold-box {
   margin: .75rem 0 1rem;
-  border: 1px solid rgba(148,163,184,.30);
-  border-radius: .5rem;
-  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: rgba(255, 255, 255, .02);
   font-size: .9rem;
 }
 
@@ -39,23 +413,23 @@ details.fold-box > summary {
   align-items: center;
   justify-content: space-between;
   gap: .75rem;
-  padding: .5rem .85rem;
-  border-radius: calc(.5rem - 1px);
+  padding: .55rem .9rem;
+  border-radius: calc(.6rem - 1px);
   cursor: pointer;
   list-style: none;                       /* hide the default marker (Firefox) */
   font-weight: 600;
   line-height: 1.4;
-  color: inherit;                         /* theme text colour */
+  color: var(--heading);
 }
 
 details.fold-box > summary::-webkit-details-marker {
   display: none;                          /* hide the default marker (Chrome, Safari) */
 }
 
-details.fold-box > summary::after {      /* caret on the right, as on .drop */
+details.fold-box > summary::after {      /* caret on the right */
   content: "\25B8";
-  font-size: 1rem;                        /* same caret size as .drop */
-  opacity: .8;
+  font-size: 1rem;
+  color: var(--muted);
   transition: transform .2s ease;
 }
 
@@ -64,17 +438,12 @@ details.fold-box[open] > summary::after {
 }
 
 details.fold-box > summary:hover {
-  background: rgba(148,163,184,.08);
-}
-
-details.fold-box > summary:focus-visible {
-  outline: 2px solid #52adc8;             /* theme link colour */
-  outline-offset: 2px;
+  background: rgba(148, 163, 184, .08);
 }
 
 details.fold-box[open] > summary {
-  border-bottom: 1px solid rgba(148,163,184,.25);
-  border-radius: calc(.5rem - 1px) calc(.5rem - 1px) 0 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: calc(.6rem - 1px) calc(.6rem - 1px) 0 0;
 }
 
 details.fold-box > ul {
@@ -84,4 +453,25 @@ details.fold-box > ul {
 
 details.fold-box > ul > li:last-child {
   margin-bottom: 0;
+}
+
+/* Small link buttons, used after a reference: [Paper] [Code] */
+.link-pills a,
+a.link-pill {
+  display: inline-block;
+  margin: .1em .15em .1em 0;
+  padding: .05em .6em .1em;
+  border: 1px solid rgba(147, 197, 253, .38);
+  border-radius: 999px;
+  font-size: .82em;
+  line-height: 1.5;
+  text-decoration: none;
+  text-indent: 0;
+  white-space: nowrap;
+}
+
+.link-pills a:hover,
+a.link-pill:hover {
+  border-color: var(--accent);
+  background: rgba(147, 197, 253, .10);
 }

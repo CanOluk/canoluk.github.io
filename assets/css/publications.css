@@ -1,22 +1,38 @@
 /* Only loads on /publications/ via page_css (see _pages/publications.md) */
 
+/* Section labels: small capitals with a thin rule */
 .page__content h2 {
-  font-size: 1.1em;
-  margin: 1.6em 0 0.6em;
-  padding-bottom: 0;
+  margin: 2.2em 0 .9em;
+  padding-bottom: .45em;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .78em;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
 }
 
-/* Reference list: no bullets, hanging indent, a little air between entries */
+.page__content h2:first-child {
+  margin-top: .6em;
+}
+
+/* Reference list: no bullets, hanging indent, a little air between entries.
+   The [Paper] and [Code] links are small buttons (.link-pills in custom.css). */
 .page__content ul {
   list-style: none;
   margin: 0;
   padding-left: 0;
-  font-size: 0.9em;
-  line-height: 1.5;
+  font-size: .9em;
+  line-height: 1.55;
 }
 
 .page__content li {
-  margin-bottom: 0.8em;
+  margin-bottom: .95em;
   padding-left: 1.2em;
   text-indent: -1.2em;
+}
+
+/* the row of link buttons under a reference */
+.page__content li br + a {
+  margin-top: .3em;
 }

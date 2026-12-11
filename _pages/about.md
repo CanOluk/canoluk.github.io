@@ -15,7 +15,7 @@ I am a postdoctoral researcher in the [Denison Lab](https://sites.bu.edu/denison
 
 
 
-<span style="font-size: 93%;"> My research focuses on building robust and scalable computational models of human visual perception. I develop principled, interpretable models (e.g., Bayesian Ideal Observers) and test predictions against behavioral data from tasks incorporating high input complexity (challenges inherent in natural signals) and output complexity (measuring the multivariate nature of percepts). I am also interested in the theory of scalability and robustness of computational principles from the lab to real-world settings and broadly interested in human behavior and its underlying neural mechanisms (e.g., confidence and consciousness).</span>
+<span style="font-size: 93%;"> My research focuses on building robust and scalable computational models of human visual perception. I develop principled, interpretable models (e.g., Bayesian Ideal Observers) and test predictions against behavioral data from tasks incorporating high input complexity (challenges inherent in natural signals) and output complexity (measuring the multivariate nature of percepts). I am also interested in the theory of scalability and robustness of computational principles from the lab to real-world settings and broadly interested in human behavior and its underlying neural mechanisms (e.g., confidence and consciousness). You can read more on my [research page](/research/).</span>
 
 <span style="font-size: 93%;"> You can check out my [Google Scholar profile](https://scholar.google.com/citations?user=NwCzTz8AAAAJ&hl=en) and see some of the [models](https://github.com/CanOluk).</span>
 <div style="height:12px;"></div>
@@ -32,7 +32,7 @@ I am a postdoctoral researcher in the [Denison Lab](https://sites.bu.edu/denison
 <details class="fold-box news-more" markdown="1">
 <summary>Earlier news</summary>
 
-- **2026** — Published a book chapter with Michael Herzog: *Discreteness versus continuity of conscious perception* in *Comprehensive Consciousness (2nd ed.)*, Elsevier.
+- **2026** — Published a book chapter with Michael Herzog: [*Discreteness versus continuity of conscious perception*](https://doi.org/10.1016/B978-0-443-29258-3.00021-5) in *Consciousness: A Comprehensive Reference* (2nd ed.), Elsevier.
 - **May 2026** — Co-authored a presentation at VSS: *Evidence for winner-take-all dynamics in long-lasting visual integration*.
 - **April 2026** — Gave an invited talk at the Department of Neuroscience, Bilkent University: *Finding Scalable Principles of Vision: Computational Mechanisms of 3D Surface Slant Estimation*.
 - **February 2026** — Gave an invited talk at the Department of Psychology, Bilkent University: *Towards Scalable Computational Principles of Perception: Modeling Human Behavior Under Realistic Task Complexity*.
